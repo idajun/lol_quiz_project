@@ -1,0 +1,8 @@
+.container { padding:20px; max-width:500px; margin:auto; }
+.card { background:#fff; padding:15px; margin-bottom:15px; border-radius:12px; box-shadow:0 2px 5px rgba(0,0,0,0.1); }
+.option { display:block; width:100%; margin-top:8px; padding:10px; border-radius:10px; border:1px solid #ccc; background:#f8f8f8; }
+.selected { background:#cde3ff; border-color:#5b9bff; }
+.title { text-align:center; font-size:24px; font-weight:bold; margin-bottom:20px; }
+.submit, .reset { width:100%; padding:12px; background:#007bff; color:#fff; border:none; border-radius:12px; margin-top:20px; }
+.result { text-align:center; background:#fff; padding:20px; border-radius:12px; box-shadow:0 2px 5px rgba(0,0,0,0.1); }
+.champ { font-size:22px; font-weight:bold; margin:8px 0; }
